@@ -73,6 +73,7 @@ body {
   border: 3px solid transparent;
   border-radius: 12px;
   cursor: pointer;
+  background: #45475a;
 }
 
 #picker input:checked + img {
